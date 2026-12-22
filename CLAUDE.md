@@ -39,4 +39,4 @@ Start: Launch-Profil `PersonsApi` in `src/PersonsApi/Properties/launchSettings.j
 - Tests: xUnit, Arrange/Act/Assert, Methodennamen `Methode_Erwartung`. Jede Verhaltensänderung braucht einen Test.
 - Dateikodierung beachten: `ColorMapper.cs` und Tests enthalten Umlaute (grün, türkis, weiß). Beim Bearbeiten die vorhandene Kodierung beibehalten und danach prüfen, dass `dotnet test` weiter grün ist.
 - Commits klein halten, ein Thema pro Commit; Diff vor dem Commit durchsehen.
-- Die Lösung nicht öffentlich machen (Hinweis aus der Aufgabenstellung).
+- Das Repo ist ein öffentlicher Fork. Die Aufgabenstellung wünscht einen Fork und ein privates Repository; ein Fork eines öffentlichen Repos lässt sich auf GitHub nicht privat stellen (Hinweis steht oben in der README.md).

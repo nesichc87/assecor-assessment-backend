@@ -1,3 +1,5 @@
+> **Hinweis zu diesem Repository:** Dies ist meine Lösung der Backend-Aufgabe von Assecor. Laut Aufgabenstellung sollte das Assessment geforkt und die Lösung im privaten Repository bearbeitet werden. Ein Fork eines öffentlichen Repositorys lässt sich auf GitHub nicht auf privat stellen, deshalb ist dieser Fork öffentlich. Die Lösung liegt in `src/PersonsApi/`, die Tests in `PersonsApi.Tests/`. Der folgende Text ist die unveränderte Aufgabenstellung von Assecor.
+
 # Assecor Assessment Test (DE)
 
 ## Zielsetzung
